@@ -8,7 +8,7 @@ main{
 .container{
     display: flex;
     flex-direction: column;
-    background: yellow;
+    background:rgb(169, 180, 166) ;
     width: 400px;
     height: 600px;
     align-items: center;
@@ -60,7 +60,7 @@ button{
     font: bold 1.2rem serif;
     text-align: center;
     background: black;
-    color: yellow;
+    color: rgb(243, 243, 238);
     cursor: pointer;
 
 
@@ -73,5 +73,51 @@ button{
     align-items: center;
     width: 300px;
     height: 150px;
-    border-radius:
+    border-radius: 5px;
+    background: black;
+    color: rgb(255, 0, 0);
+    padding: 20px;
+    box-sizing:border-box;
+    user-select: none;
+    font: bold 1.2rem serif;
+}
+
+body{
+    background-image: url('background.jpg');
+    /*background-size: cover; /* a imagem cobre toda a area*/
+   /* background-repeat:no-repeat ; /*evita repeticao*/
+    background-attachment: fixed;
+    background-position:center ;
+    
+}
+.cabecalho-container{
+    
+    display: flex; /* Ativa o modo de alinhamento em linha */
+    align-items: center; /* Alinha o texto e a imagem verticalmente ao centro */
+    justify-content: space-between; /* Empurra o texto para a esquerda e a imagem para a direita */
+    padding: 20px;
+    color: rgb(13, 13, 14);
+    width: 100px;
+    height: auto;
+    
+}
+
+.img-header{
+    width: 50px;
+    height: auto;
+    margin-right:0px;
+
+   
+
+}
+header{
+  background: white;
+   border-radius: 10px; 
+   border: solid white;
+   padding-inline-start: 20px;
+   padding-bottom: 20px;
+}
+
+.Pai{
+    
 }
